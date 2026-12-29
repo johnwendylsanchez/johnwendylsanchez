@@ -1,6 +1,6 @@
 # Hi, I'm John Wendyl Sanchez 👋
 
-I'm a student at the University of Cebu who loves web development.
+I'm a student at the University of Cebu who loves web development. I am confident in speaking ,
 I'm still learning and adapting, one project at a time.
 
 ## What I'm currently working on
