@@ -10,3 +10,6 @@ I'm still learning and adapting, one project at a time.
 ## Tools I use
 -  HTML, CSS, JavaScript
 -  VS Code, Git, GitHub
+
+## How to reach me
+- 📧 Email: johnwendylsanchez165@gmail.com
